@@ -180,7 +180,19 @@ export const projects: Project[] = [
     description: "Wordlist generator with specific details.",
     tags: ["Python", "Security", "Exploitation"],
     status: "Completed"
-  }
+  },
+  {
+    name: "Auralink",
+    description: "Anonymous matching chat application",
+    tags:["Devlopment", "Social", "Networking"],
+    status: "Completed"
+  },
+  {
+    name: "Numora",
+    description: "Application personalized surprise messages through unique numeric codes.",
+    tags: ["Lightweight", "Secure", "Fun"],
+    status: "Completed"
+  },
 ]
 
 export type SkillGroup = {
