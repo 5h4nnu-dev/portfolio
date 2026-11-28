@@ -101,6 +101,30 @@ export const featuredProjects: FeaturedProject[] = [
       { value: "2", label: "report formats" },
     ],
   },
+  {
+    id: "auralink",
+    terminalTitle: "Auralink — stack & signals",
+    name: "Auralink",
+    summary:
+      "Real-time anonymous chat that pairs you with a random stranger — no accounts, no profiles, no saved history.",
+    description:
+      "Express 5 + Socket.IO server and a React 18/Vite client with interest-based matching, a 10-second fallback, typing indicators, WebRTC voice signaling and live presence. Messages stay ephemeral in memory.",
+    repo: "https://github.com/5h4nnu-dev/Auralink",
+    stack: ["React 18", "Socket.IO", "Express 5", "WebRTC", "Zod"],
+    features: [
+      "Instant random matching with optional shared-interest tags",
+      "Fallback to any available partner after 10 seconds",
+      "Low-latency Socket.IO messaging with typing indicators",
+      "Anonymous WebRTC voice calls with mute and call duration",
+      "Live presence: users online and active chats",
+      "Ephemeral in-memory sessions — nothing written to storage",
+    ],
+    metrics: [
+      { value: "10s", label: "match fallback" },
+      { value: "0", label: "stored messages" },
+      { value: "2", label: "chat participants" },
+    ],
+  },
 ]
 
 export const attackChain = [
