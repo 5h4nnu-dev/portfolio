@@ -193,6 +193,12 @@ export const projects: Project[] = [
     tags: ["Lightweight", "Secure", "Fun"],
     status: "Completed"
   },
+  {
+    name: "Stegsweep",
+    description: "Steganography analysis tool for ctf that reveals info from images",
+    tags: ["Kali", "Red team", "Forensics"],
+    status: "Completed"
+  },
 ]
 
 export type SkillGroup = {
