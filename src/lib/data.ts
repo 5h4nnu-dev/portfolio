@@ -199,6 +199,12 @@ export const projects: Project[] = [
     tags: ["Kali", "Red team", "Forensics"],
     status: "Completed"
   },
+  {
+    name: "Prompt Bash",
+    description: "Ai prompt injection script generator for authorised testing.",
+    tags: ["Ai", "Security" ,"Red Team"],
+    status: "Completed"
+  },
 ]
 
 export type SkillGroup = {
