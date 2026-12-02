@@ -202,7 +202,13 @@ export const projects: Project[] = [
   {
     name: "Prompt Bash",
     description: "Ai prompt injection script generator for authorised testing.",
-    tags: ["Ai", "Security" ,"Red Team"],
+    tags: ["AI", "Security" ,"Red Team"],
+    status: "Completed"
+  },
+  {
+    name: "Apivanta",
+    description: "AI-Browser extension that observes API traffic in web applications.",
+    tags: ["AI", "Extension", "Recon"],
     status: "Completed"
   },
 ]
@@ -248,6 +254,7 @@ export const skillGroups: SkillGroup[] = [
       { name: "AI", level: 80 },
       { name: "AI Agents", level: 70 },
       { name: "Automation", level: 80 },
+      { name: "Ai Tooling", level: 90}
     ],
   },
   {
